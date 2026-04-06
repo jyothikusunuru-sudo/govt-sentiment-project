@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Analyze Scheme</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="/">Home</a>
+    <a href="/analyze">Analyze</a>
+    <a href="/schemes">Schemes</a>
+</div>
+
+<div class="container">
+    <h2>Analyze Public Response</h2>
+
+    <form method="POST">
+        <input type="text" name="scheme" placeholder="Enter Scheme Name" required><br>
+        <textarea name="comment" placeholder="Enter Public Comment" required></textarea><br>
+        <button type="submit">Analyze</button>
+    </form>
+</div>
+
+</body>
+</html>

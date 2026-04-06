@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Analyzed Schemes</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="/">Home</a>
+    <a href="/analyze">Analyze</a>
+    <a href="/schemes">Schemes</a>
+</div>
+
+<div class="container">
+    <h2>Analyzed Government Schemes</h2>
+
+    {% for scheme, results in schemes.items() %}
+        <div class="scheme-card">
+            <h3>{{ scheme }}</h3>
+
+            {% for item in results %}
+                <div class="comment-box">
+                    <p><strong>Comment:</strong> {{ item.comment }}</p>
+                    <p><strong>Sentiment:</strong> {{ item.sentiment }}</p>
+                    <p><strong>Suggestion:</strong> {{ item.suggestion }}</p>
+                    <hr>
+                </div>
+            {% endfor %}
+
+        </div>
+        <br>
+    {% endfor %}
+
+</div>
+
+</body>
+</html>
